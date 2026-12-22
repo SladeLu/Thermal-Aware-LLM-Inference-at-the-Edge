@@ -24,16 +24,6 @@ When a phone or an embedded device runs a large language model (LLM), heat from 
 
 在手机或嵌入式设备上运行大语言模型时，上一次推理产生的余热可能让下一次请求的响应变慢。本综述梳理了推理过程中热量如何产生、如何在设备内部传递，以及不同散热方式如何影响设备在两次请求之间的降温速度。我们比较了运行时系统调整推理负载、处理器频率和任务部署位置的不同策略，并讨论如何结合温度、延迟、输出质量和能耗来评估持续推理的表现。
 
-## Reading guide · 阅读指南
-
-| PDF | Where to start | 阅读重点 |
-| --- | --- | --- |
-| p. 4 | **Fig. 2** connects heat generation, propagation, and dissipation with runtime control and service outcomes. | **图 2** 展示产热、传热、散热、运行时控制与服务表现之间的反馈关系。 |
-| p. 6 | **Fig. 3** maps thermal models, sensors, cooling designs, and control methods to the problems they address. | **图 3** 梳理热模型、传感器、散热设计和控制方法分别能解决哪些问题。 |
-| p. 10 | **Fig. 4 and Table 2** show which controls a device can use and how to test them under the same load. | **图 4 和表 2** 说明如何根据设备条件选择控制策略，并在相同负载下比较效果。 |
-| pp. 13–14 | **Tables 3 and 4** compare the metrics studies report and identify which outcomes they measure for the same requests. | **表 3 和表 4** 对照各项研究报告的指标，区分哪些结果来自同一批请求。 |
-| p. 17 | **Section 5.4.1** shows why energy per prompt and energy per correct answer can favor different token limits. | **第 5.4.1 节** 举例说明，为何提高输出长度上限后，每次请求的平均能耗上升，每个正确答案的平均能耗却下降。 |
-
 ## Citation
 
 Rui Lu, Linshan Jiang, and Jin Zhang. 2026. Thermal-Aware LLM Inference at the Edge: A Brief Survey of Characterization, Control, and Evaluation. Preprint.
@@ -45,6 +35,7 @@ Rui Lu, Linshan Jiang, and Jin Zhang. 2026. Thermal-Aware LLM Inference at the E
   author = {Lu, Rui and Jiang, Linshan and Zhang, Jin},
   title  = {{Thermal-Aware LLM Inference at the Edge: A Brief Survey of Characterization, Control, and Evaluation}},
   year   = {2026},
-  note   = {Preprint}
+  note   = {Preprint},
+  url    = {https://github.com/SladeLu/Thermal-Aware-LLM-Inference-at-the-Edge}
 }
 ```
