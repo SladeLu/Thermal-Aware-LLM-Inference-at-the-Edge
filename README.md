@@ -1,6 +1,6 @@
 # Thermal-Aware LLM Inference at the Edge: A Brief Survey of Characterization, Control, and Evaluation
 
-**Rui Lu, Linshan Jiang, and Jin Zhang** · 2027 · Preprint
+**Rui Lu, Linshan Jiang, and Jin Zhang** · January 2027 · Preprint
 
 [**Read the preprint · 阅读预印本 (PDF)**](./Thermal-Aware-LLM-Inference-at-the-Edge-Preprint.pdf) · [English](#overview) · [中文](#中文简介) · [Citation · 引用本文](#citation) · [BibTeX](#bibtex)
 
@@ -26,7 +26,7 @@ When a phone or an embedded device runs a large language model (LLM), heat from 
 
 ## Citation
 
-Rui Lu, Linshan Jiang, and Jin Zhang. 2027. Thermal-Aware LLM Inference at the Edge: A Brief Survey of Characterization, Control, and Evaluation. Preprint.
+Rui Lu, Linshan Jiang, and Jin Zhang. January 2027. Thermal-Aware LLM Inference at the Edge: A Brief Survey of Characterization, Control, and Evaluation. Preprint.
 
 ### BibTeX
 
@@ -35,6 +35,7 @@ Rui Lu, Linshan Jiang, and Jin Zhang. 2027. Thermal-Aware LLM Inference at the E
   author = {Lu, Rui and Jiang, Linshan and Zhang, Jin},
   title  = {{Thermal-Aware LLM Inference at the Edge: A Brief Survey of Characterization, Control, and Evaluation}},
   year   = {2027},
+  month  = jan,
   note   = {Preprint},
   url    = {https://github.com/SladeLu/Thermal-Aware-LLM-Inference-at-the-Edge}
 }
